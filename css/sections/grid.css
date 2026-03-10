@@ -1,0 +1,47 @@
+/* grid principal do layout */
+.layout {
+  display: grid;
+  grid-template:
+  "hero" 90vh
+  "why" 400px
+  "about" 400px
+  "company" 450px
+  "services" auto
+  "global" auto / 1fr;
+}
+
+@media (max-width: 1024px) {
+  .layout {
+    grid-template:
+      "hero" 80vh
+      "why" auto
+      "about" auto
+      "company" auto
+      "services" auto
+      "global" auto / 1fr;
+  }
+}
+
+@media (max-width: 768px) {
+  .layout {
+    grid-template:
+      "hero" 70vh
+      "why" auto
+      "about" auto
+      "company" auto
+      "services" auto
+      "global" auto / 1fr;
+  }
+}
+
+@media (max-width: 480px) {
+  .layout {
+    grid-template:
+      "hero" 60vh
+      "why" auto
+      "about" auto
+      "company" auto
+      "services" auto
+      "global" auto / 1fr;
+  }
+}

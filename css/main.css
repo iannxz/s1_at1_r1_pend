@@ -1,0 +1,13 @@
+/* importando todos os estilos */
+@import url("./base/reset.css");
+@import url("./layout/header.css");
+@import url("./layout/footer.css");
+@import url("./sections/grid.css");
+@import url("./sections/hero.css");
+@import url("./sections/feature.css");
+@import url("./sections/why_us.css");
+@import url("./sections/company.css");
+@import url("./sections/services.css");
+@import url("./sections/global.css");
+@import url("./components/buttons.css");
+@import url("./components/scroll-reveal.css");

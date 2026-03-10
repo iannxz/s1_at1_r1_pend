@@ -1,0 +1,152 @@
+/* seção why us */
+.why__us {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 80px 80px 60px;
+  background-color: #f8f8f8;
+  margin-top: 100px;
+}
+
+.why__us-container {
+  width: 100%;
+  max-width: 1200px;
+  text-align: center;
+}
+
+.why__us-title {
+  font-size: 2rem;
+  font-weight: bold;
+  color: #1a8fff;
+  margin-bottom: 50px;
+}
+
+.why__us-content {
+  margin-top: 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  position: relative;
+  padding: 0 50px;
+}
+
+.why__us-content::before {
+  content: "";
+  height: 2px;
+  width: calc(100% - 100px);
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, 12px);
+  background-color: #dfdfdf;
+  z-index: 0;
+}
+
+.why__us-item {
+  width: 180px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 15px;
+  position: relative;
+  z-index: 1;
+}
+
+.why__us-label {
+  color: #b3b3b3;
+  font-size: 0.9rem;
+  font-weight: 500;
+  text-align: center;
+  line-height: 1.3;
+}
+
+.why__us-circle {
+  width: 16px;
+  height: 16px;
+  border-radius: 50%;
+  background-color: #d0d0d0;
+  border: 3px solid #fff;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  position: relative;
+}
+
+.why__us-item--active .why__us-label {
+  color: #1a8fff;
+  font-weight: 600;
+  font-size: 1rem;
+}
+
+.why__us-item--active .why__us-circle {
+  width: 24px;
+  height: 24px;
+  background-color: #1a8fff;
+  border: 4px solid #fff;
+  box-shadow: 0 3px 8px rgba(26, 143, 255, 0.4);
+}
+
+@media (max-width: 1024px) {
+  .why__us {
+    padding: 60px 40px 40px;
+    margin-top: 130px;
+  }
+
+  .why__us-content {
+    padding: 0 20px;
+  }
+}
+
+@media (max-width: 768px) {
+  .why__us {
+    margin-top: 210px;
+    padding: 40px 20px 30px;
+  }
+
+  .why__us-title {
+    font-size: 1.5rem;
+  }
+
+  .why__us-content {
+    flex-direction: column;
+    gap: 30px;
+    padding: 0;
+  }
+
+  .why__us-content::before {
+    width: 2px;
+    height: calc(100% - 40px);
+    top: 20px;
+    left: 50%;
+    transform: translateX(-50%);
+  }
+
+  .why__us-item {
+    width: auto;
+  }
+}
+
+@media (max-width: 480px) {
+  .why__us {
+    margin-top: 240px;
+    padding: 40px 15px 30px;
+  }
+
+  .why__us-title {
+    font-size: 1.3rem;
+    margin-bottom: 30px;
+  }
+}
+
+.about__container {
+  display: grid ;
+  grid-template-columns: 1fr / repeat(2, 1fr);
+  width: 100%;
+  height: 100%;
+}
+
+.about__image {
+  width : 100%;
+  height: 100%;
+  display: flex;
+  justify-content: flex-end;
+  align-items: flex-end;
+}

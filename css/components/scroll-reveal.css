@@ -1,0 +1,19 @@
+/* animação de scroll */
+.scroll-reveal {
+  opacity: 0;
+  transform: translateY(30px);
+  transition: opacity 0.6s ease-out, transform 0.6s ease-out;
+}
+
+.scroll-reveal.revealed {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.scroll-reveal:nth-child(even) {
+  transform: translateY(40px) scale(0.98);
+}
+
+.scroll-reveal:nth-child(even).revealed {
+  transform: translateY(0) scale(1);
+}

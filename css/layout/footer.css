@@ -1,0 +1,237 @@
+/* rodapé */
+.footer {
+  background-color: #05132a;
+}
+
+.footer__main {
+  display: grid;
+  grid-template-columns: 1.2fr 1fr 1fr 1.3fr;
+  gap: 40px;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 80px 80px 50px;
+}
+
+.footer__logo {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 24px;
+}
+
+.footer__logo-icon {
+  font-size: 2.5rem;
+  color: #fff;
+}
+
+.footer__logo-title {
+  display: block;
+  color: #fff;
+  font-size: 1.2rem;
+  font-weight: 700;
+}
+
+.footer__logo-sub {
+  display: block;
+  color: rgba(255, 255, 255, 0.5);
+  font-size: 0.75rem;
+}
+
+.footer__desc {
+  color: rgba(255, 255, 255, 0.55);
+  font-size: 0.85rem;
+  line-height: 1.8;
+  margin-bottom: 28px;
+}
+
+.footer__socials {
+  display: flex;
+  gap: 0;
+}
+
+.footer__social-link {
+  width: 44px;
+  height: 44px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  color: #fff;
+  font-size: 0.95rem;
+  transition: background 0.3s ease, border-color 0.3s ease;
+}
+
+.footer__social-link:hover {
+  background: #1a8fff;
+  border-color: #1a8fff;
+}
+
+.footer__links-title {
+  color: #fff;
+  font-size: 1.05rem;
+  font-weight: 600;
+  margin-bottom: 24px;
+}
+
+.footer__links-list {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.footer__links-list li a {
+  color: rgba(255, 255, 255, 0.55);
+  font-size: 0.85rem;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  transition: color 0.3s;
+}
+
+.footer__links-list li a i {
+  font-size: 0.7rem;
+  color: rgba(255, 255, 255, 0.35);
+  transition: color 0.3s;
+}
+
+.footer__links-list li a:hover {
+  color: #fff;
+}
+
+.footer__links-list li a:hover i {
+  color: #1a8fff;
+}
+
+.footer__subscribe-text {
+  color: rgba(255, 255, 255, 0.55);
+  font-size: 0.85rem;
+  line-height: 1.8;
+  margin-bottom: 24px;
+}
+
+.footer__subscribe-form {
+  display: flex;
+}
+
+.footer__subscribe-input {
+  flex: 1;
+  padding: 12px 16px;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  background: rgba(255, 255, 255, 0.05);
+  color: #fff;
+  font-size: 0.85rem;
+  font-family: inherit;
+  outline: none;
+  transition: border-color 0.3s;
+}
+
+.footer__subscribe-input::placeholder {
+  color: rgba(255, 255, 255, 0.35);
+}
+
+.footer__subscribe-input:focus {
+  border-color: #1a8fff;
+}
+
+.footer__subscribe-btn {
+  width: 50px;
+  background-color: #1a8fff;
+  border: none;
+  color: #fff;
+  font-size: 1rem;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: background 0.3s;
+}
+
+.footer__subscribe-btn:hover {
+  background-color: #0056cc;
+}
+
+.footer__bottom {
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 20px 80px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.footer__bottom-links {
+  display: flex;
+  gap: 30px;
+}
+
+.footer__bottom-links a {
+  color: rgba(255, 255, 255, 0.5);
+  font-size: 0.8rem;
+  transition: color 0.3s;
+}
+
+.footer__bottom-links a:hover {
+  color: #fff;
+}
+
+.footer__bottom-credit {
+  color: rgba(255, 255, 255, 0.5);
+  font-size: 0.8rem;
+}
+
+.footer__bottom-highlight {
+  color: #4caf50;
+  font-weight: 600;
+  transition: color 0.3s;
+}
+
+.footer__bottom-highlight:hover {
+  color: #66cc6a;
+}
+
+@media (max-width: 1024px) {
+  .footer__main {
+    grid-template-columns: 1fr 1fr;
+    padding: 60px 40px 40px;
+  }
+
+  .footer__bottom {
+    padding: 20px 40px;
+  }
+}
+
+@media (max-width: 768px) {
+  .footer__main {
+    grid-template-columns: 1fr;
+    padding: 40px 20px 30px;
+    gap: 30px;
+  }
+
+  .footer__bottom {
+    flex-direction: column;
+    gap: 12px;
+    padding: 20px 20px;
+    text-align: center;
+  }
+
+  .footer__bottom-links {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 15px;
+  }
+}
+
+@media (max-width: 480px) {
+  .footer__main {
+    padding: 30px 15px 20px;
+  }
+
+  .footer__bottom {
+    padding: 15px 15px;
+  }
+
+  .footer__subscribe-input {
+    padding: 10px 12px;
+  }
+}

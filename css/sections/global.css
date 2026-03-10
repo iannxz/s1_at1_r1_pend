@@ -1,0 +1,118 @@
+/* secao metricas e mapa */
+.global {
+  grid-area: global;
+  background-color: #ffffff;
+  padding: 80px 80px;
+  display: flex;
+  align-items: center;
+}
+
+.global__container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  max-width: 1200px;
+  margin: 0 auto;
+  width: 100%;
+  gap: 40px;
+}
+
+.global__stats {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 40px 60px;
+  flex-shrink: 0;
+}
+
+.global__stat {
+  display: flex;
+  align-items: baseline;
+  gap: 10px;
+}
+
+.global__stat-number {
+  font-size: 3rem;
+  font-weight: 300;
+  color: #1a5fa8;
+  line-height: 1;
+}
+
+.global__stat-text {
+  font-size: 0.85rem;
+  color: #888;
+  line-height: 1.4;
+}
+
+.global__map {
+  flex: 1;
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+}
+
+.global__map-image {
+  width: 100%;
+  max-width: 580px;
+  height: auto;
+  object-fit: contain;
+}
+
+@media (max-width: 1024px) {
+  .global {
+    padding: 50px 40px;
+  }
+
+  .global__stats {
+    gap: 30px 40px;
+  }
+
+  .global__stat-number {
+    font-size: 2.4rem;
+  }
+
+  .global__map-image {
+    max-width: 420px;
+  }
+}
+
+@media (max-width: 768px) {
+  .global {
+    padding: 40px 20px;
+  }
+
+  .global__container {
+    flex-direction: column;
+    gap: 30px;
+  }
+
+  .global__stats {
+    gap: 24px 40px;
+    width: 100%;
+  }
+
+  .global__stat-number {
+    font-size: 2rem;
+  }
+
+  .global__map-image {
+    max-width: 100%;
+  }
+}
+
+@media (max-width: 480px) {
+  .global {
+    padding: 30px 15px;
+  }
+
+  .global__stats {
+    gap: 20px 20px;
+  }
+
+  .global__stat-number {
+    font-size: 1.6rem;
+  }
+
+  .global__stat-text {
+    font-size: 0.75rem;
+  }
+}
